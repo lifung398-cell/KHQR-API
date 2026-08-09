@@ -115,7 +115,7 @@ Example:
 from bakong_khqr import KHQR
 
 # Create an instance of KHQR with Bakong Developer Token:
-khqr = KHQR("eyJhbGciOiJIUzI1NiIsI...nMhgG87BWeDg9Lu-_CKe1SMqC0")
+khqr = KHQR("ak_c10196431ba4681221d7d8332cd01a3bf92c1e4bbe9eb2ed")
 
 # Generate QR code data for a transaction:
 qr_string = khqr.create_qr(
